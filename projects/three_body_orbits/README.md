@@ -1,7 +1,5 @@
 # Three-body orbit simulation
 
-This directory holds Python code for simulating three gravitating bodies in `astro-projects`. The scripts integrate Newton's equations of motion using fourth-order Runge-Kutta (RK4) steps and track system invariants over time.
-
 ## Physics model
 
 Each body $i$ has mass $m_i$, position $\mathbf{r}_i$, and velocity $\mathbf{v}_i$ under mutual Newtonian gravity:
